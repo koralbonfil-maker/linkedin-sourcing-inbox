@@ -68,4 +68,4 @@ flowchart LR
 
 ---
 
-Built by [Koral Bonfil](https://koralbonfil.com), a recruiter who builds the tools she wishes existed.
+Built by [Koral Bonfil](https://koralbonfil.com), building AI tools for recruiting and HR, and teaching teams to build their own.

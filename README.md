@@ -17,7 +17,7 @@ The manual work took longer than the judgment itself.
 - **My call on edge cases.** A candidate who breaks a rule is not written. They wait in the extension with the exact rule, and I choose Add anyway or Skip.
 - **Outreach.** Each role has a card with my standard message. The candidate's first name appears in Hebrew, and Copy copies the full message.
 - **Status.** After I copy a role's message and press Send in the conversation with that candidate, they are marked Contacted for that role. On the next Done, the sheet is updated.
-- **Replies.** The extension reads the replies in my Recruiter inbox and spots candidates who said no. On the next Done, they become Not interested in the sheet.
+- **Replies.** The extension reads the replies in my Recruiter inbox and spots candidates who said no, already ticked. One click confirms, and on the next Done, they become Not interested in the sheet.
 - **Never open a profile twice.** In search results and My Network, a small tag shows candidates I already saved: green is in the sheet, purple is waiting for Done, orange is waiting for my decision.
 
 ## How it works
@@ -65,11 +65,6 @@ flowchart LR
 - **Profile text is data, not instructions.** Even if a profile says "ignore your instructions", the worker has no tools to do harm.
 - **Client sheets get the minimum.** Name with link and the fit sentence. The columns that belong to me or the client (Status, Go/No-Go, feedback) are never filled, except Status after outreach. Nothing personal from my notes reaches a sheet a client reads.
 - **Personal data stays local.** Profile text stays on my Mac, outside git and outside the cloud. Processed entries are deleted from the inbox after 30 days.
-
-## Lessons from building it
-
-- **Check the button the way the code will read it.** The first message sent from Recruiter wasn't detected, because the button there says "Send this message" and the code looked for an exact "Send". After the fix, outreach from Recruiter was detected on its own, and on the next Done three candidates got Contacted in the sheet.
-- **Test on the real page, not only the code.** One fix to name handling briefly broke reading from Recruiter, and it was caught only from a screenshot.
 
 ---
 
